@@ -1,5 +1,6 @@
 streamlit
 pandas
 matplotlib
+gtts
 scikit-learn
-gTTS
+xgboost==1.7.6
